@@ -1,0 +1,51 @@
+baseURL: "https://blog.lukkshh.dev/"
+locale: en-us
+title: "lukkshh"
+theme: PaperMod
+
+enableRobotsTXT: true
+
+pagination:
+  pagerSize: 10
+
+params:
+  env: production
+  author: lukkshh
+  description: "Software engineering, technology and experiments."
+
+  defaultTheme: auto
+  disableThemeToggle: false
+
+  ShowReadingTime: true
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: true
+  ShowCodeCopyButtons: true
+  ShowShareButtons: false
+  ShowWordCount: true
+  showtoc: true
+  comments: false
+
+  homeInfoParams:
+    Title: "Hey, I'm Luka."
+    Content: "Software engineering, technology, experiments and things I learn along the way."
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+menu:
+  main:
+    - name: Posts
+      url: /posts/
+      weight: 10
+    - name: Archives
+      url: /archives/
+      weight: 20
+    - name: Tags
+      url: /tags/
+      weight: 30
+    - name: Search
+      url: /search/
+      weight: 40
